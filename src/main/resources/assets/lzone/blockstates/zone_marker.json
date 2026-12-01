@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "lzone:block/zone_marker"
+    }
+  }
+}

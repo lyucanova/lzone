@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "lzone:block/flag_base" },
+    "facing=east":  { "model": "lzone:block/flag_base", "y": 90 },
+    "facing=south": { "model": "lzone:block/flag_base", "y": 180 },
+    "facing=west":  { "model": "lzone:block/flag_base", "y": 270 }
+  }
+}
